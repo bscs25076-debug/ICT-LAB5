@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+       <title>LAB 04</title>
+     <link rel="stylesheet" type="text/css" href="BSCS25076_LAB4.css">
+      
+    </head>
+
+    <body>
+      <div class="chatbot_c" id="chatbox">
+        <div id="chat_log" class="chat_w"></div>
+        <div class="input">
+          <input type="text" id="user-input" placeholder="Type your message..." onkeydown="if(event.key === 'Enter'){ sendMessage(); }">
+
+          <button onclick="sendmessage()">Send</button>
+
+        </div>
+      </div>
+
+
+  <header>
+    <section class="section_0">
+      <nav>
+         <a href="25076_home.html" class="active">Home</a>
+        <a href="BSCS25076_Products.html">Products</a>
+        <a href="25076_contact.html">About Us</a>
+        
+
+
+      </nav>
+    </section>
+  </header>
+
+  <div class="gurl">
+    <h1 class="site-title">Golden Aura</h1>
+  </div>
+
+<section class="section_2" id ="product">
+    <div class="p_banner">
+        <div class="p_content">
+            <h2>EXPLORE OUR PRODUCT</h2>
+           <a href="BSCS25076_Products.html" class="product-btn">VIEW COLLECTION</a>
+
+        </div>
+    </div>
+</section>
+
+<footer class="hehe">
+  <div class="f_content">
+    <h3>CONTACT US</h3>
+    <P><b>CELL:</b>03219412466</p>
+    <p><b>EMAIL:</b> goldenaura@gmail.com</p>
+    <p><b>ADDRESS:</b> 54 block c model town, lahore.</p>
+     <p id="year"> </p>
+  </div>
+ 
+</footer>
+
+<script src="BSCS25076.js"></script>
+    </body>
+</html>

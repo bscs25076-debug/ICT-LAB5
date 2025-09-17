@@ -1,0 +1,263 @@
+body {
+    font-family: Arial;
+}
+
+.section_0{
+    background-color: #333;
+    padding: 1rem 2rem;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+.section_0 nav{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.section_0 nav a{
+    color: white;
+    margin-right: 2rem;
+    font-size: 1.1rem;
+    transition: color 0.4s ease;
+}
+.section_0 nav a{
+    color:darkkhaki;
+}
+.gurl{
+    background-image: url(gg.jpg);
+    height: 100vh;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+.site-title{
+     color: beige;
+     font-size: 4rem;
+     font-weight: bold;
+     text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7);
+
+}
+.section_2 .p_banner{
+    background-image: url(bscs25076_image0.png);
+    height: 100vh;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.p_content{
+    text-align: center;
+    background-color: rgba(0, 0, 0, 0.5);
+    padding: 39px;
+    border-radius: 11px;
+}
+.p_content h2{
+    color: white;
+    font-size: 3rem;
+    margin-bottom: 20px;
+}
+.product-btn{
+    padding: 1rem 25px;
+    background-color:beige;
+    font-weight: bold;
+    font-size: 1rem;
+    border-radius: 5px;
+    transition: background-color 0.4s ease;
+}
+.product-btn:hover{
+ background-color: coral;
+}
+.hehe{
+    background-color: burlywood;
+    color: ghostwhite;
+    padding: 2rem 20px;
+    text-align: center;
+    margin-top: 50px;
+}
+.hehe h3{
+    margin-bottom: 1rem;
+    font-size: 24px;
+    color:brown;
+
+}
+.hehe p{
+    margin: 8px 0;
+    font-size: 1rem;
+    text-decoration: underline;
+}
+.nope{
+     background-color: darkgoldenrod;
+    color: beige;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+.nope h1{
+    margin: 0%;
+
+}
+.nope-link{
+    color: azure;
+    margin-left: 20px;
+    font-weight: bold;
+}
+.nope-link a.active {
+  color: beige(142, 156, 127);
+}
+.nope-link a:hover{
+    text-decoration: underline;
+}
+.p_container{
+    padding: 20px;
+    display:flex ;
+    flex-direction: column;
+    gap: 20px;
+}
+.p_box{
+    background-color: beige;
+    display: flex;
+    align-items: center;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    gap: 20px;
+}
+.p_box img{
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+.p_detail{
+flex: 1;
+}
+.p_detail h2{
+    margin: 0 0 10px;
+    color: antiquewhite;
+}
+.price{
+    font-size: 18px;
+    margin-bottom: 5px;
+    color:chocolate ;
+}
+
+.not{
+    color: red;
+}
+.availability{
+    font-weight: bold;
+    margin-bottom: 10px;
+
+}
+.IN{
+    color: green;
+}
+.p_detail p {
+  margin: 5px 0;
+}
+.bulb{
+    background-color: darkgoldenrod;
+    color: beige;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.bulb h1{
+    font-size: 24px;
+}
+.bulb nav a{
+    color: white;
+    margin-left: 20px;
+    font-weight: bold;
+
+}
+.bulb nav a .active{
+    color: chartreuse;
+
+}
+.bilb nav a :hover{
+    text-decoration: underline;
+}
+.contact-box{
+    background-color:burlywood;
+    margin: 50px auto;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1) ;
+    width: 80%;
+    max-width:500px ;
+    text-align: center;
+
+}
+.contact-box h2{
+    color: darkgoldenrod;
+    margin-bottom: 25px;
+}
+.contact-box p{
+    font-size: 18px;
+    margin: 10px 0;
+}
+.social_media{
+    margin-top: 20px;
+}
+.social_media a img{
+    width: 40px;
+    height: 40px;
+    margin: 0 10px;
+    transition: transform 0.3s ease;
+    align-items: center;
+}
+.social-media a img:hover {
+  transform: scale(1.2);
+}
+.chatbot_c{
+   width: 305px;
+   background: wheat;
+   border: 1px solid whitesmoke;
+   border-radius: 5px;
+   overflow: hidden;
+   position: fixed;
+   bottom: 20px;
+   right:20px ;
+   box-shadow:0 0 10px rgba(0,0,0,0.2); 
+   z-index: 999;
+}
+.chat_w{
+    height: 300px;
+    overflow-y: auto;
+    padding: 11px;
+    background: wheat;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+}
+.input{
+display: flex;
+border-top: 1px solid whitesmoke;
+}
+input[type=text]{
+    flex: 1;
+    padding: 10px;
+    font-size: 14px;
+
+
+}
+button{
+    padding: 10px 15px;
+    background-color: beige;
+    color: azure;
+    cursor: pointer;
+    font-weight: bold;
+}
+button:hover {
+    background-color: rgb(128, 75, 6);
+}
